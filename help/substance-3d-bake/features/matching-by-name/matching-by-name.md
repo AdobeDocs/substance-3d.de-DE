@@ -1,7 +1,7 @@
 ---
-helpx_url: 'https://helpx.adobe.com/de/substance-3d-bake/features/matching-by-name.html'
+helpx_url: 'https://helpx.adobe.com/substance-3d-bake/features/matching-by-name.html'
 breadcrumb-title: ''
-description: Verwenden Sie die Funktion "Namensgleich", um Mesh mit niedriger und hoher Poly-Zahl zu isolieren und Geometrieausblutungen während des Baking führend Vorgangs zu verhindern.
+description: Verwenden Sie die Funktion "Namensgleich", um Mesh mit niedriger und hoher Poly-Zahl zu isolieren und Geometrieausblutungen während des Bakings zu verhindern.
 helpx_creative_field: ''
 helpx_description: bakers > Features > Matching by Name
 helpx_experience_level: ''
@@ -14,9 +14,7 @@ source-git-commit: d57629bee333101dd9f40f30ed24ff84b6b8c6f1
 workflow-type: tm+mt
 source-wordcount: '739'
 ht-degree: 0%
-
 ---
-
 
 # Zuordnung nach Name
 
@@ -24,11 +22,11 @@ ht-degree: 0%
 
 &quot;Mit Namen abgleichen&quot; ist der Name einer Datenmethode, die in Substance Bakers verwendet werden kann, um Mesh mit niedrigem Poly- und hohem Poly-Wert auf der Grundlage ihres Namens zu isolieren.
 
-Diese Funktion ist sehr nützlich, um zu vermeiden, dass beim Baking führ Geometrien übereinander verlaufen, um saubere Texturen zu erzielen. Es wird vermieden, dass Mesh (oft als &quot;Explodieren&quot; bezeichnet) entfernt werden müssen, um dasselbe Ergebnis zu erzielen.
+Diese Funktion ist sehr nützlich, um zu vermeiden, dass beim Baking Geometrien übereinander verlaufen, um saubere Texturen zu erzielen. Es wird vermieden, dass Mesh (oft als &quot;Explodieren&quot; bezeichnet) entfernt werden müssen, um dasselbe Ergebnis zu erzielen.
 
 ## Wann wird die Zuordnung nach Name verwendet?
 
-### Normalen-Map Baking führend mit Mesh-Blutung
+### Normalen-Map Baking mit Mesh-Blutungen
 
 In diesem Beispiel verläuft der Helm, der sich oben auf dem Kopf der Figur befindet, über die Fläche der Figur.
 
@@ -42,7 +40,7 @@ Durch Aktivieren von &quot;Passend nach Name&quot; können wir den Helm ignorier
 
 In diesem Beispiel sind die &quot;Schaltflächen&quot; am oberen Rand des Kastens schwebende Geometrie, sie sind nicht mit der High-Poly-Mesh verbunden. Daher werden standardmäßig Schatten auf dem darunter liegenden Feld Geworfen, wodurch die Geometriebegrenzung angezeigt wird.
 
-Durch Aktivieren der Einstellung &quot;Abgleich nach Name&quot; für die Einstellung &quot;**Hintergrundfläche ignorieren**&quot; kann die ambient occlusion Baking geführt werden, während der Bereich unter den Schaltflächen ignoriert wird, damit sie wie ein einzelnes Feld aussieht.*Dieses Ergebnis basiert auf der Verwendung der Einstellung &quot;Hintergrund ignorieren&quot;.*
+Durch Aktivieren der Einstellung &quot;Abgleich nach Name&quot; für die Einstellung &quot;**Hintergrundfläche ignorieren**&quot; können wir den ambient occlusion Baking geführt und dabei den Bereich unter den Schaltflächen ignorieren, damit er wie ein einzelnes Kästchen aussieht.*Dieses Ergebnis basiert auf der Verwendung der Einstellung &quot;Hintergrund ignorieren&quot;.*
 
 | *Mesh* | *Übereinstimmung nach Name von* | *Übereinstimmung nach Name auf* |
 | --- | --- | --- |
@@ -91,7 +89,7 @@ Die Zuordnung nach Name kann in den [allgemeinen Parametern](../../bakers-settin
 Die Standardsuffixe lauten \_low und \_high und können wie folgt geändert werden:
 
 * **Substance Painter**: Im [Baking-Fenster](../../getting-started/software-interface/3d-painter/substance-3d-painter.md), innerhalb der allgemeinen Parameter.
-* **Substance Designer**: In den [Projekteinstellungen](https://experienceleague.adobe.com/de/docs/substance-3d-designer/using/workspace/preferences/project-settings) unter den Baking-Einstellungen.
+* **Substance Designer**: In den [Projekteinstellungen](https://experienceleague.adobe.com/en/docs/substance-3d-designer/using/workspace/preferences/project-settings) unter den Baking-Einstellungen.
 
 ## High-Poly-Meshs von zBrush
 
@@ -100,4 +98,4 @@ Aus zBrush exportierte Mesh mit hoher Poly-Qualität können für das Baking mit
 | *Dateiformat* | *Beschreibung* |
 | --- | --- |
 | **FBX** | Es gibt keine spezifischen Parameter zum Aktivieren/Deaktivieren, Meshdateien können unverändert verwendet werden. |
-| **OBJ** | Von zBrush exportierte OBJ-Dateien funktionieren standardmäßig nicht mit &quot;**Matching By Name**&quot;. Es ist auch möglich, Substance Painter anzuweisen, den Dateinamen des Meshs zu verwenden, anstatt Mesh anhand ihres Namens abzugleichen.Gehen Sie hierzu wie folgt vor:<ol data-preserve-html="true"><li data-preserve-html="true"><strong>Deaktivieren Sie </strong> den Gruppenparameter (Grp) für <strong>jedes</strong>-Untertool.</li><li data-preserve-html="true"><strong>Name</strong> die OBJ Datei entsprechend (z. B.: <strong>body_high.obj</strong>).</li></ol> ![](../../assets/zbrush-setting.png) |
+| **OBJ** | OBJ von zBrush exportierten Dateien funktionieren standardmäßig nicht mit **Übereinstimmender Name**. Es ist auch möglich, Substance Painter anzuweisen, den Dateinamen des Meshs zu verwenden, anstatt Mesh anhand ihres Namens abzugleichen.Gehen Sie hierzu wie folgt vor:<ol data-preserve-html="true"><li data-preserve-html="true"><strong>Deaktivieren Sie </strong> den Gruppenparameter (Grp) für <strong>jedes</strong>-Untertool.</li><li data-preserve-html="true"><strong>Name</strong> die OBJ Datei entsprechend (z. B.: <strong>body_high.obj</strong>).</li></ol> ![](../../assets/zbrush-setting.png) |
