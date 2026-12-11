@@ -5,9 +5,7 @@ source-git-commit: a3ceb4df30f08099799bc2caecc5446d3832fc06
 workflow-type: tm+mt
 source-wordcount: '1424'
 ht-degree: 0%
-
 ---
-
 
 # Häufig gestellte Fragen zu OpenPBR
 
@@ -15,7 +13,7 @@ ht-degree: 0%
 
 +++Was ist OpenPBR und welche Version wird von Painter unterstützt?
 
-OpenPBR ist eine von der Academy Software Foundation gehostete Open-Material-Spezifikation, die ein standardisiertes Anwendungsmodell definiert, das für eine konsistente Schattierung über Anwendungen hinweg entwickelt wurde. Die Dokumentation von [Painter enthält weitere Informationen zur Verwendung von OpenPBR](https://experienceleague.adobe.com/de/docs/substance-3d-painter/using/home).
+OpenPBR ist eine von der Academy Software Foundation gehostete Open-Material-Spezifikation, die ein standardisiertes Anwendungsmodell definiert, das für eine konsistente Schattierung über Anwendungen hinweg entwickelt wurde. Die Dokumentation von [Painter enthält weitere Informationen zur Verwendung von OpenPBR](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/home).
 
 +++
 
