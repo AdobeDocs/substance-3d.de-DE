@@ -5,9 +5,7 @@ source-git-commit: a3ceb4df30f08099799bc2caecc5446d3832fc06
 workflow-type: tm+mt
 source-wordcount: '1424'
 ht-degree: 0%
-
 ---
-
 
 # Häufig gestellte Fragen zu OpenPBR
 
